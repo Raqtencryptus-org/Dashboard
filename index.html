@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Raqt Encryptus — Cybersecurity Courses & Pentesting</title>
+  <meta name="description" content="Raqt Encryptus offers hands-on cybersecurity courses and professional penetration testing services." />
+  <meta name="robots" content="index,follow" />
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+  <!-- Razorpay Checkout (keep, will be used by Pay buttons) -->
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">RE</span>
+      <span class="brand-text">Raqt Encryptus</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle Menu" id="navToggle">☰</button>
+    <nav class="nav" id="navMenu">
+      <a href="index.html#courses">Courses</a>
+      <a href="index.html#services">Pentesting</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h1>Learn Cybersecurity. Secure the Future.</h1>
+        <p class="lead">Practical courses and professional penetration testing services trusted by teams and learners across India.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#courses">Explore Courses</a>
+          <a class="btn btn-outline" href="#services">View Pentesting</a>
+        </div>
+        <div class="trust-badges">
+          <span>✓ Hands-on Labs</span>
+          <span>✓ Experienced Instructors</span>
+          <span>✓ Razorpay Secure Checkout</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="card">
+          <h3>Quick Enrolment</h3>
+          <p class="muted">Kickstart your journey in cybersecurity with beginner-friendly content.</p>
+          <button class="btn btn-primary" data-pay="49900" data-item="Intro to Cybersecurity (Self-paced)">Enroll Now — ₹499</button>
+          <p class="xsmall muted">You’ll be redirected to Razorpay to complete payment.</p>
+        </div>
+        <div class="card">
+          <h3>Book a Pentest</h3>
+          <p class="muted">Get a proposal for your web, mobile, or network penetration test.</p>
+          <a class="btn btn-outline" href="contact.html">Request Proposal</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses" class="section">
+    <div class="container">
+      <h2>Featured Courses</h2>
+      <div class="grid-3">
+        <div class="card course">
+          <h3>Intro to Cybersecurity</h3>
+          <p>Foundational concepts, threat landscape, security hygiene, and lab walkthroughs.</p>
+          <ul class="bullets">
+            <li>6+ hours video + labs</li>
+            <li>Certificate of completion</li>
+            <li>Community support</li>
+          </ul>
+          <div class="price-row"><span class="price">₹499</span><button class="btn btn-primary" data-pay="49900" data-item="Intro to Cybersecurity (Self-paced)">Enroll</button></div>
+        </div>
+        <div class="card course">
+          <h3>Web App Pentesting</h3>
+          <p>Hands-on with OWASP Top 10, recon, exploitation, reporting best practices.</p>
+          <ul class="bullets">
+            <li>12+ hours video + labs</li>
+            <li>Capstone assessment</li>
+            <li>Report templates included</li>
+          </ul>
+          <div class="price-row"><span class="price">₹2,999</span><button class="btn btn-primary" data-pay="299900" data-item="Web App Pentesting (Self-paced)">Enroll</button></div>
+        </div>
+        <div class="card course">
+          <h3>Network Security Essentials</h3>
+          <p>Vuln scanning, hardening, SIEM basics, and incident response walkthroughs.</p>
+          <ul class="bullets">
+            <li>10+ hours content</li>
+            <li>Downloadable cheatsheets</li>
+            <li>Live Q&A session</li>
+          </ul>
+          <div class="price-row"><span class="price">₹1,999</span><button class="btn btn-primary" data-pay="199900" data-item="Network Security Essentials (Self-paced)">Enroll</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section alt">
+    <div class="container">
+      <h2>Penetration Testing Services</h2>
+      <div class="grid-3">
+        <div class="card service">
+          <h3>Web & API Pentesting</h3>
+          <p>Manual + automated testing with detailed PoCs and prioritized remediation.</p>
+        </div>
+        <div class="card service">
+          <h3>Mobile App Pentesting</h3>
+          <p>Android/iOS testing covering auth, data storage, network security, and more.</p>
+        </div>
+        <div class="card service">
+          <h3>Network & Cloud Security</h3>
+          <p>Configuration review, threat modeling, attack simulation, and hardening.</p>
+        </div>
+      </div>
+      <div class="cta-center">
+        <a class="btn btn-outline" href="contact.html">Request a Proposal</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>What Learners & Clients Say</h2>
+      <div class="grid-3">
+        <div class="card">
+          <p>"Crystal-clear explanations and practical labs. Landed my first SOC role!"</p>
+          <span class="xsmall muted">— A. Sharma</span>
+        </div>
+        <div class="card">
+          <p>"Professional pentest and a report our devs could actually act on."</p>
+          <span class="xsmall muted">— K. Iyer, SaaS CTO</span>
+        </div>
+        <div class="card">
+          <p>"Worth every rupee. The templates and checklists alone are gold."</p>
+          <span class="xsmall muted">— P. Gupta</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container grid-4">
+    <div>
+      <div class="brand brand-footer">
+        <span class="brand-mark">RE</span>
+        <span class="brand-text">Raqt Encryptus</span>
+      </div>
+      <p class="muted">Learn cybersecurity. Defend smarter. Test deeper.</p>
+      <div class="secure">
+        <img src="razorpay-secure.svg" alt="Razorpay Secure" />
+        <span>Payments powered by Razorpay</span>
+      </div>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms & Conditions</a></li>
+        <li><a href="refund.html">Refund & Cancellation</a></li>
+        <li><a href="shipping.html">Shipping/Delivery</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul class="contact-list">
+        <li>Email: <a href="mailto:raqtencryptus@gmail.com">raqtencryptus@gmail.com</a></li>
+        <li>Phone: <a href="tel:+916200407432">+916200407432</a></li>
+        <li>Location: Jamshedpur, India</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <small>© 2025 Raqt Encryptus. All rights reserved.</small>
+  </div>
+</footer>
+
+</body>
+</html>

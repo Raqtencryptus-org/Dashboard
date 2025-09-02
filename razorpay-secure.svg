@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="30" viewBox="0 0 120 30" fill="none">
+  <rect width="120" height="30" rx="6" fill="#0E1419" stroke="#1f2630"/>
+  <text x="12" y="19" font-family="Inter, Arial" font-size="12" fill="#cfe8ff">Razorpay Secure</text>
+  <path d="M100 8 L112 8 L108 22 L96 22 L100 8 Z" fill="#2de39b"/>
+</svg>
